@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apple — Perfil de empresa</title>
+  <meta name="description" content="Página informativa sobre Apple: historia, productos, valores y enlaces útiles." />
+  <meta name="author" content="Aleix" />
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" />
+  <style>
+    :root {
+      --bg: #0f0f11;
+      --card: #17171a;
+      --text: #e8e8ea;
+      --muted: #a8a8ad;
+      --accent: #06c; /* Apple blue */
+      --good: #34c759; /* Apple green */
+      --warn: #ff9f0a; /* Apple orange */
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      padding: 72px 24px 32px;
+      background: radial-gradient(1200px 600px at 10% -20%, #1b1b1f 0%, var(--bg) 60%);
+      border-bottom: 1px solid #222327;
+    }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+    .brand {
+      display: flex; align-items: center; gap: 16px; margin-bottom: 12px;
+    }
+    .brand img { width: 40px; height: 40px; filter: invert(1) grayscale(1); }
+    h1 {
+      font-size: 2.2rem; margin: 0 0 8px; letter-spacing: -0.5px;
+    }
+    .tagline { color: var(--muted); font-size: 1rem; margin-bottom: 24px; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 14px; border-radius: 10px; border: 1px solid #2a2b31;
+      background: linear-gradient(180deg, #1b1c20, #16171a);
+    }
+    main { padding: 32px 0 64px; }
+    section { margin: 24px 0; }
+    .grid {
+      display: grid; gap: 16px;
+    }
+    @media (min-width: 800px) {
+      .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid #232429;
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 {
+      margin: 0 0 8px; font-size: 1.1rem;
+    }
+    .card p { margin: 0 0 10px; color: #cfcfd4; }
+    .list { margin: 8px 0 0; padding-left: 18px; }
+    .badge {
+      display: inline-block; font-size: 0.85rem;
+      padding: 6px 10px; border-radius: 999px; border: 1px solid #2a2b31;
+      background: #1b1c20; color: var(--muted);
+    }
+    .stat {
+      display: flex; align-items: baseline; gap: 8px; margin: 6px 0;
+    }
+    .stat b { font-size: 1.1rem; }
+    footer {
+      padding: 28px 24px; border-top: 1px solid #222327; color: var(--muted);
+    }
+    .pill {
+      display: inline-flex; gap: 10px; align-items: center; flex-wrap: wrap;
+    }
+    .pill a { border: 1px solid #2a2b31; border-radius: 999px; padding: 6px 12px; background: #1b1c20; }
+    .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .sr-only { position: absolute; left: -9999px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <img alt="Logo de Apple" src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" />
+        <span class="badge">Perfil de empresa</span>
+      </div>
+      <h1>Apple</h1>
+      <p class="tagline">Diseño, hardware, software y servicios integrados para experiencias sencillas y potentes.</p>
+      <div class="hero-actions">
+        <a class="cta" href="#productos" aria-label="Ver productos destacados">Explorar productos</a>
+        <a class="cta" href="#enlaces" aria-label="Ir a enlaces oficiales">Enlaces oficiales</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="resumen" class="grid cols-3">
+      <article class="card">
+        <h3>Resumen</h3>
+        <p>Apple es una empresa tecnológica centrada en crear dispositivos y servicios con un fuerte enfoque en la privacidad, el rendimiento y el diseño.</p>
+        <ul class="list">
+          <li><b>Fundación:</b> 1976</li>
+          <li><b>Sede:</b> Cupertino, California (EE. UU.)</li>
+          <li><b>Áreas:</b> Hardware, software, servicios</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Propuesta de valor</h3>
+        <p>Integración vertical: hardware, sistemas operativos y servicios propios que funcionan en conjunto con alta calidad y soporte duradero.</p>
+        <ul class="list">
+          <li><b>Diseño:</b> Minimalista y centrado en la experiencia</li>
+          <li><b>Privacidad:</b> Funciones avanzadas por defecto</li>
+          <li><b>Ecosistema:</b> Dispositivos que “se entienden” entre sí</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Datos destacados</h3>
+        <div class="stat"><b>iPhone</b> <span class="muted">línea de smartphones de referencia</span></div>
+        <div class="stat"><b>Mac</b> <span class="muted">computadoras con chips Apple Silicon</span></div>
+        <div class="stat"><b>Servicios</b> <span class="muted">App Store, iCloud, Apple Music, TV+</span></div>
+      </article>
+    </section>
+
+    <section id="productos" class="grid cols-2">
+      <article class="card">
+        <h3>Productos principales</h3>
+        <ul class="list">
+          <li><b>iPhone:</b>
+            Smartphone con iOS, enfoque en cámara, rendimiento y privacidad.</li>
+          <li><b>iPad:</b>
+            Tablet para creatividad, educación y productividad con Apple Pencil.</li>
+          <li><b>Mac:</b>
+            Portátiles y de escritorio con macOS y chips Apple Silicon.</li>
+          <li><b>Apple Watch:</b>
+            Reloj inteligente con salud, fitness y notificaciones integradas.</li>
+          <li><b>AirPods:</b>
+            Audio inalámbrico con integración instantánea y cancelación activa.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Software y servicios</h3>
+        <ul class="list">
+          <li><b>iOS, iPadOS, macOS, watchOS:</b>
+            Sistemas operativos propios con actualizaciones periódicas.</li>
+          <li><b>App Store:</b>
+            Distribución de apps, pagos y suscripciones.</li>
+          <li><b>iCloud:</b>
+            Copias de seguridad, sincronización y almacenamiento seguro.</li>
+          <li><b>Apple Music, TV+, Arcade, News+:</b>
+            Contenidos y entretenimiento bajo suscripción.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="historia" class="grid cols-2">
+      <article class="card">
+        <h3>Historia breve</h3>
+        <p>Apple nace en 1976 con ordenadores personales, evoluciona con Mac y revoluciona móviles con iPhone en 2007. Desde entonces amplía su ecosistema con servicios y dispositivos wearables.</p>
+      </article>
+      <article class="card">
+        <h3>Hitos</h3>
+        <ul class="list">
+          <li><b>1976:</b> Fundación de Apple Computer.</li>
+          <li><b>1984:</b> Lanzamiento del Macintosh.</li>
+          <li><b>2001:</b> iPod y iTunes.</li>
+          <li><b>2007:</b> iPhone y App Store (2008).</li>
+          <li><b>2020–:</b> Transición a Apple Silicon en Mac.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="valores" class="grid cols-3">
+      <article class="card">
+        <h3>Diseño y experiencia</h3>
+        <p>Apple prioriza interfaces limpias, accesibilidad y rendimiento, buscando que la tecnología “desaparezca” al usarla.</p>
+      </article>
+      <article class="card">
+        <h3>Privacidad y seguridad</h3>
+        <p>Funciones como procesamiento en el dispositivo y controles claros de permisos apuntan a salvaguardar los datos del usuario.</p>
+      </article>
+      <article class="card">
+        <h3>Sostenibilidad</h3>
+        <p>Compromisos públicos de reducción de huella ambiental, reciclaje y materiales con menor impacto en toda su cadena.</p>
+      </article>
+    </section>
+
+    <section id="contacto" class="grid cols-2">
+      <article class="card">
+        <h3>Contacto</h3>
+        <p>Para atención al cliente y soporte técnico, consulta los canales oficiales.</p>
+        <div class="pill">
+          <a href="https://www.apple.com/es/" target="_blank" rel="noopener">Sitio oficial</a>
+          <a href="https://support.apple.com/es-es" target="_blank" rel="noopener">Soporte</a>
+          <a href="https://www.apple.com/es/newsroom/" target="_blank" rel="noopener">Sala de prensa</a>
+          <a href="https://developer.apple.com/" target="_blank" rel="noopener">Desarrolladores</a>
+        </div>
+      </article>
+
+      <article class="card" id="enlaces">
+        <h3>Enlaces rápidos</h3>
+        <ul class="list">
+          <li><b>Comprar:</b> <a href="https://www.apple.com/es/store" target="_blank" rel="noopener">Apple Store</a></li>
+          <li><b>Privacidad:</b> <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener">Compromisos de privacidad</a></li>
+          <li><b>Medio ambiente:</b> <a href="https://www.apple.com/environment/" target="_blank" rel="noopener">Iniciativas</a></li>
+          <li><b>Inversores:</b> <a href="https://investor.apple.com/" target="_blank" rel="noopener">Relación con inversores</a></li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Contenido informativo y no oficial. Marca y logotipo pertenecen a Apple Inc.</p>
+      <p>&copy; 2025 — Hecho por Aleix</p>
+    </div>
+  </footer>
+</body>
+</html>
